@@ -30,4 +30,4 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameters `x` and `x`, and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:TODO)
+![flowchart](https://diagrams.helpful.dev/d/d:1ixDlXID)
