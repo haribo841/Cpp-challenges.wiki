@@ -28,4 +28,4 @@ The function uses a fixed amount of space for the input parameter `num` and the 
 No additional memory is allocated dynamically.
 The function does not create any data structures or variables that scale with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d/d:TODO)
+![flowchart](https://diagrams.helpful.dev/d/d:7f4JUqSj)
