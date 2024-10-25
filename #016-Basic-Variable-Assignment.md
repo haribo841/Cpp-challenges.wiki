@@ -1,4 +1,4 @@
-# [Are the Numbers Equal?](https://edabit.com/challenge/MjqfxLg3pNv4enF9f)
+# [Basic Variable Assignment](https://edabit.com/challenge/F7KH5DHbst7p8f4GW)
 Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
 bugs functional_programming language_fundamentals strings
