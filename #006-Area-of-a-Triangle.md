@@ -12,7 +12,9 @@ Write a function that takes the base and height of a triangle and `return` its a
 `triArea(10, 10) ➞ 50`
 
 Notes
+
 The area of a triangle is: (base * height) / 2
+
 Don't forget to return the result.
 
 
@@ -29,3 +31,5 @@ The function uses a fixed amount of space for the input parameters `base` and `h
 No additional memory is allocated dynamically.
 
 ![flowchart](https://diagrams.helpful.dev/d/d:Y0Ty6aaM)
+
+The bitwise right shift approach is faster than the arithmetic division for dividing by 2 when inputs are guaranteed to be non-negative. However, remember that bitwise shifts can give incorrect results if the product of base * height is negative, as it doesn't handle rounding in the same way.
