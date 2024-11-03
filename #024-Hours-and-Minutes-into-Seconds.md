@@ -1,5 +1,5 @@
 # [Convert Hours and Minutes into Seconds](https://edabit.com/challenge/PjZCAgDagKBaubYbb)
-Published by [iamissam](https://edabit.com/user/BkPgkDQGHm66X4Qai)
+Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
 
 language_fundamentals math
 
