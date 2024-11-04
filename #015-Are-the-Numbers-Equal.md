@@ -1,7 +1,7 @@
 # [Are the Numbers Equal?](https://edabit.com/challenge/MjqfxLg3pNv4enF9f)
 Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
 
-coonditions language_fundamentals logic
+conditions language_fundamentals logic
 
 Create a function that takes two integers and checks if they are equal.
 
