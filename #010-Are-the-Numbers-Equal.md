@@ -1,5 +1,5 @@
 # [Are the Numbers Equal?](https://edabit.com/challenge/oDnoAHEnAsL78sQh9)
-Published by [JJCUBER](https://edabit.com/user/eEyuiHGDmjdMbfwPp)
+Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
 
 conditions language_fundamentals logic
 
