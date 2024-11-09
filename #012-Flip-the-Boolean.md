@@ -1,4 +1,4 @@
-# [Flip the Boolean](https://edabit.com/challenge/seB6cQjuSqgudatyF)
+# [Flip the Boolean](https://edabit.com/challenge/hd5o7BEDPvduGhzD7)
 Published by [Helen Yu](https://edabit.com/user/2QziknsznNeMPRh3g)
 
 conditions language_fundamentals logic
