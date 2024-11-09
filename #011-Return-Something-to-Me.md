@@ -29,3 +29,5 @@ The function creates a new string that is the concatenation of "something " and 
 The new string's length is 10+𝑛, which is proportional to the length of the input string a.
 
 ![flowchart](https://diagrams.helpful.dev/d/d:kbrTAlaT)
+
+Concatenation using the `+` operator in simple cases is optimized by the compiler and can use allocated memory more efficiently, but in this case `append` was faster, perhaps because it is in a situation where the target string already has allocated memory, since it minimizes memory allocation operations. `stringstream` was the slowest, so it is better to avoid it in critical sections that require high performance.
