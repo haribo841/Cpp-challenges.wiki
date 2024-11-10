@@ -11,8 +11,6 @@ Create a function that finds the maximum range of a triangle's third edge, where
 
 `nextEdge(9, 2) ➞ 10`
 
-**READ EVERY WORD CAREFULLY, CHARACTER BY CHARACTER!**
-
 `(side1 + side2) - 1` = maximum range of third edge.
 
 The side lengths of the triangle are positive integers.
