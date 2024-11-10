@@ -1,5 +1,5 @@
 # [Frames Per Second](https://edabit.com/challenge/jX2Hjsk5Xf6T3qdur)
-Published by [NoisNette](https://edabit.com/user/eMuCpJ2spXWkJjWNz)
+Published by [NoisNette](https://edabit.com/user/3vfSPbjTxjLDjeDzz)
 
 algorithms language_fundamentals math numbers
 
