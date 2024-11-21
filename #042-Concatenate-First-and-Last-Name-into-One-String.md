@@ -19,3 +19,13 @@ The time complexity of this function is _O(n+m)_, where `n` is the length of las
 ### Space Complexity:
 The time complexity of this function is _O(n+m)_. A new string is created to store the result, which requires space equal to the combined length of the inputs `(n + m)`.
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:Eby2RuU3)
+
+Concatenating string manually using dynamic memory allocation:
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:qCO5pbpk)
+Dynamic string manipulation is ~2.3x slower on average compared to string concatenation.
+CPU time is approximately 4–5x higher than string concatenation.
+While converting the `buffer` to a `std::string`, both the `buffer` and the `std::string` coexist briefly, making the peak memory usage **2 × O(n + m)**.
+Dynamic string manipulation likely incurs overhead due to:
+* Heap allocations: For managing dynamically growing buffers.
+* Function calls: Added complexity in handling dynamic operations.
+* Temporary object creation: May involve intermediate copies or buffers.
