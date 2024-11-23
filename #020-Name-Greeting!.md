@@ -22,3 +22,12 @@ The time complexity of `helloName` is _O(n)_, , where 𝑛 is the length of the 
 The space complexity is also _O(n)_, as a new string is created to hold the concatenated result. This new string requires space proportional to the length of the input `name`, as well as the fixed characters `"Hello "` and `"!"`.
 
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:65gHUBci)
+
+As challenge #011 used Concatenation, I wanted to use different approach `std::string::append`, which is almost twice faster since it directly modifies the string without creating temporary objects or additional overhead.
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:T3ZOkOgd)
+
+My own implementation of append was lambda function which adds additional function call overhead and may prevent certain compiler optimizations so it was slowest among all methods.
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:2HqEJDoC)
+
+Another approach to make non-lambda append. Faster than the lambda-based implementation, but still slower than both `append` and `concatenate`:
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:LIFt5pgE)
