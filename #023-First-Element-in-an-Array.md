@@ -20,3 +20,7 @@ The time complexity of `getFirstValue` is _O(1)_, or constant time. Accessing an
 The space complexity is also _O(1)_. The function does not require any additional memory that scales with the size of the input vector. Only the input vector reference and the integer to hold the first element's value are needed, which uses a fixed amount of memory.
 
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:k2hembut)
+Own implementation
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:C6axTkEv)
+Direct check if the vector is empty using pointer logic
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:kdrslzNc)
