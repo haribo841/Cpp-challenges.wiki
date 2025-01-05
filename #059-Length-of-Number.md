@@ -28,7 +28,7 @@ Overall Time Complexity is _O(log n)_.
 ### Space Complexity:
 
 The function uses a fixed amount of extra space:
-*  Integer variables count and `n` for computation, so _O(1)_.
+*  Integer variables `count` and `n` for computation, so _O(1)_.
 
 Approach 1![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:Kb8PR6Yx)
 
