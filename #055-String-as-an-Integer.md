@@ -50,6 +50,6 @@ Approach 2:
 * No additional memory is allocated based on the size of the input.
 
 Approach 1:
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:9bpQ4ntP)
-Approach 2:
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:NX1oVM0f)
+Approach 2:
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:9bpQ4ntP)
