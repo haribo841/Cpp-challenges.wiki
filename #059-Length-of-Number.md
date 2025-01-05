@@ -1,0 +1,35 @@
+# [Length of Number](https://edabit.com/challenge/52GYrbMJsMk3BrCeu) 
+Published by [Someone1](https://edabit.com/user/bi7cvQ3sziZHxhXJa) 
+
+_no C++ implementation_
+
+numbers
+
+Create a function that takes a number n and returns its length.
+
+`Length(10) ➞ 2`
+
+`Length(5000) ➞ 4`
+
+`Length(0) ➞ 1`
+
+### Time Complexity:
+**Approach 1: Mathematical Calculation**
+
+Overall Time Complexity is _O(log n)_.
+* The number of iterations in the while loop is equal to the number of digits in 𝑛.
+* If the number has 𝑑 digits, the loop runs 𝑑 times. Division by 10 is an _O(1)_ operation.
+* _O(d)_, where 𝑑 is the number of digits in 𝑛. For a number 𝑛, 𝑑=⌊log⁡<sub>10</sub>(𝑛)⌋+1.
+
+**Approach 2: Using Logarithms**
+1. **Logarithm Calculation**: Calculating the base-10 logarithm of 𝑛 (`log10(n)`) is a constant-time operation, as the logarithm is computed directly via hardware or optimized libraries.
+2. **Flooring and Adding**: These are basic arithmetic operations, which are also _O(1)_.
+
+### Space Complexity:
+
+The function uses a fixed amount of extra space:
+*  Integer variables count and `n` for computation, so _O(1)_.
+
+Approach 1![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:Kb8PR6Yx)
+
+Approach 2![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:WV6gUekc)
