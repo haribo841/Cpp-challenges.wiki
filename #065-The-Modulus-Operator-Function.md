@@ -1,5 +1,5 @@
-# [The Modulus Operator Function](https://edabit.com/challenge/wtK6jn7J7ACxP9yeM)
-Published by [Einy](https://edabit.com/user/5f6oSeq4r5WTXLdCQ)
+# [The Modulus Operator Function](https://edabit.com/challenge/zeZA84cv7d7NBgCrG)
+Published by [christos Merinopoulos](https://edabit.com/user/CBwziWoAPy7qfE5MM)
 
 functional_programming
 
@@ -18,4 +18,4 @@ The time complexity of this function is _O(1)_ since the calculation involves a 
 
 ### Space Complexity:
 The time complexity of this function is _O(1)_, as no additional data structures or memory are used.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:SMp4NVGv)
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:MvSYmzBw)
