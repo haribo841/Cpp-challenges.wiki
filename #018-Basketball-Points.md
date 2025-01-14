@@ -1,4 +1,4 @@
-# [Basketball Points](https://edabit.com/challenge/mKLy6ZN4ZhHdWTeQm)
+# [Basketball Points](https://edabit.com/challenge/xiFyGg3F2FNKQtN8N)
 Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
 language_fundamentals math numbers
