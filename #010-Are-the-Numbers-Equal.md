@@ -1,4 +1,4 @@
-# [Are the Numbers Equal?](https://edabit.com/challenge/oDnoAHEnAsL78sQh9)
+# [Are the Numbers Equal?](https://edabit.com/challenge/FZK5rECZMiqu9bv9i)
 Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
 
 conditions language_fundamentals logic
