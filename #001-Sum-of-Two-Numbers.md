@@ -15,12 +15,12 @@ Notes
 Don't forget to `return` the result.
 
 
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 Single Operation: The function performs a single addition operation, which takes a constant amount of time regardless of the input values a and b.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 Fixed Space Usage: The function uses a fixed amount of space to store the two input integers and the result of their addition. No additional memory is allocated dynamically.
