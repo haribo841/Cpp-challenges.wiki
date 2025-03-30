@@ -28,4 +28,4 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameter `age` and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:1knujs6i)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPwKL2_O9Qg6ZEE6pxCHJgxdC9BAppVMn0iPOXTLThrGIZWMIBXPn2PfHeILQlx6Mq8cIVQuFVV4shPa3CmpwS9CEoZEbR6BmX6jex-hqnvF4lqqN3CWCNrD38HhIxDvBuY6zu9x3FXrpX123EH6a4q=w1560-h612-s-no-gm?authuser=4)
