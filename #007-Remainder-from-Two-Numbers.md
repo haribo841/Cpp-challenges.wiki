@@ -14,17 +14,16 @@ There is a single operator in C++, capable of providing the remainder of a divis
 `remainder(5, 5) ➞ 0`
 
 Notes
-The tests only use positive and negative integers.
-Don't forget to return the result.
+* The tests only use positive and negative integers.
+* Don't forget to return the result.
 
-
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 The modulus operation is a simple arithmetic operation that computes the remainder of `x` divided by `y`.
 The time taken for this operation does not depend on the size or value of the input; it is constant.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 The function uses a fixed amount of space for the input parameters `x` and `x`, and the return value.
