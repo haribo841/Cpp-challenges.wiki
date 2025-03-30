@@ -12,18 +12,18 @@ Create a function that takes the age in years and returns the age in days.
 `CalcAge(20) ➞ 7300`
 
 Notes
-Use 365 days as the length of a year for this challenge.
-Ignore leap years and days between last birthday and now.
-Expect only positive integer inputs.
+* Use 365 days as the length of a year for this challenge.
+* Ignore leap years and days between last birthday and now.
+* Expect only positive integer inputs.
 
 
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 The function performs a single multiplication operation and returns the result.
 The time taken for this operation does not depend on the size or value of the input; it is constant.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 The function uses a fixed amount of space for the input parameter `age` and the return value.
