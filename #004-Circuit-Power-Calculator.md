@@ -11,9 +11,7 @@ Create a function that takes `voltage` and `current` and returns the calculated 
 
 `circuitPower(480, 20) ➞ 9600`
 
-Notes
-Requires basic calculation of electrical circuits
-
+* Requires basic calculation of electrical circuits
 
 ### Time Complexity
 _O(1)_, which is constant time complexity.
