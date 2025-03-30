@@ -16,7 +16,6 @@ Notes
 * Ignore leap years and days between last birthday and now.
 * Expect only positive integer inputs.
 
-
 ### Time Complexity
 _O(1)_, which is constant time complexity.
 
