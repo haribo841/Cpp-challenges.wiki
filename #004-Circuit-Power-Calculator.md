@@ -15,13 +15,13 @@ Notes
 Requires basic calculation of electrical circuits
 
 
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 The function performs a single multiplication operation and returns the result.
 The time taken for this operation does not depend on the size or value of the input; it is constant.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 The function uses a fixed amount of space for the input parameters `voltage` and `current`, and the return value.
