@@ -11,8 +11,7 @@ Write a function that takes an integer `minutes` and converts it to seconds.
 
 `convert(2) ➞ 120`
 
-Notes
-Don't forget to `return` the result.
+* Don't forget to `return` the result.
 
 ### Time Complexity
 _O(1)_, which is constant time complexity.
