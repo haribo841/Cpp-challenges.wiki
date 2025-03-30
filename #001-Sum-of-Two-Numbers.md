@@ -23,4 +23,4 @@ _O(1)_, which is constant space complexity.
 
 Fixed Space Usage: The function uses a fixed amount of space to store the two input integers and the result of their addition. No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:jMoe1zQU)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMquxAnnjUpp4CFrb56mCxvPITwgGB39tn4s1XDDyktwCblflCj7DqXMVjfwpeoz2zE31sAs4_XmznkSoHDb92oY0iWfuv9N541Py_FMMdizAz-Z8rTjSb8sVlW1jthoDxZ75bJgU6ZfHDuNWfiLl8N=w1560-h612-s-no-gm?authuser=4)
