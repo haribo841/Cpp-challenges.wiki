@@ -14,14 +14,13 @@ Write a function that takes an integer `minutes` and converts it to seconds.
 Notes
 Don't forget to `return` the result.
 
-
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 The function performs a single multiplication operation and returns the result.
 The time taken for this operation does not depend on the size of the input; it is constant.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 The function uses a fixed amount of space for the input parameter `minutes` and the return value.
