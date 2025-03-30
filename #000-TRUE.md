@@ -19,4 +19,4 @@ _O(1)_, which is constant space complexity.
 
 No Additional Memory Usage: The function does not allocate any additional memory or use any data structures. It simply returns a fixed boolean value.
 
-![flowchart](https://diagrams.helpful.dev/d/d:VoZQaFfS)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOgCaqOVVJz23dUzUKMOanZbqloDWgidghNDq-N_KT2SwpuoXk4wh69sBA_8cXdO-NrhNo1aKKwvZAvCNEoMWYaREsfosxxGxc9aqCqFSq4_y9Z55EhfTICS7XF6ivxwaMiYCh4KqLY3n51HDC5bQYO=w1560-h612-s-no-gm?authuser=4)
