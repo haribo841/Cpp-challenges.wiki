@@ -25,4 +25,4 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameters `voltage` and `current`, and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:pTxqxUR9)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMvpdus_H6bwIbT7EYaD5PJqxsjx4Md2ygU3IMm3WaJTl6LgTpPvUlFU8AvFWZdgp_GkGZeZAH7Ufv37hmBQjdWtP0RoUNlKDP78Zy0MIaHd8eBZ5IwTVy0ZLT0h9xucD9fea_nZDSdi0gT03rBcKO4=w1560-h612-s-no-gm?authuser=4)
