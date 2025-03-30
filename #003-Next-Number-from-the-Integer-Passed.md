@@ -25,4 +25,4 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameter `a` and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:9P6k75IP)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPTN3geMbOYZbx6uZWifSdYUv-Ue6Eaxr1BII1m3Jm9PrIq0Z_48RFtjotyb12m2sxYTFnxyrFH27ngUGHx2_2FMxc0VrEzjXLxNW16hhspUvZNScY406qLkSVpHVNQHg8HTdd2UFqPyVO3IpcmSZEq=w1560-h612-s-no-gm?authuser=4)
