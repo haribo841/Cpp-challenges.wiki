@@ -25,4 +25,4 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameter `minutes` and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d:8NWM3mmS)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNxcgBoSOM1_F_Wg5kuByBys61jfC18exKwGYs31lZaoSq5j8ypfMi199mS_e3pbkpHpg0yzs5uE7apIGEXu72LzHOueYwoNUGkexeKBg6LJ4OWdIkixKt7c7EHuDht8sM9XUlOSgaZsmPj3nors6Gz=w1560-h612-s-no-gm?authuser=4)
