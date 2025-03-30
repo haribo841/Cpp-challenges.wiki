@@ -13,7 +13,7 @@ Write a function that takes the base and height of a triangle and `return` its a
 
 Notes
 
-* The area of a triangle is: (base * height) / 2
+* The area of a triangle is: `(base * height) / 2`
 
 * Don't forget to return the result.
 
