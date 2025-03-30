@@ -11,9 +11,7 @@ Create a function that takes two numbers as arguments and returns their sum.
 
 `addition(7, 3) ➞ 10`
 
-Notes
-Don't forget to `return` the result.
-
+* Don't forget to `return` the result.
 
 ### Time Complexity
 _O(1)_, which is constant time complexity.
