@@ -1,7 +1,128 @@
-In the world of programming, coding challenges are an excellent way to develop skills and test knowledge. For those looking to tackle C++ challenges, Edabit offers a rich library of tasks that can aid in learning and refining programming techniques.
+# C++ Coding Challenges
 
-GitHub, home to millions of programming projects, is also a platform where developers can share their solutions and collaborate on various challenges. For example, the repository "C++ Programming School, 6th Edition (Stephen Prata)" is a place where the user Kamfeth shares their answers to questions and solutions to programming exercises.
+Numbered C++ challenge solutions with a GoogleTest test project and Google Benchmark experiments.
 
-One of the key features of GitHub is the ability to create wiki pages, which serve as a central documentation hub for projects. GitHub wikis allow for easy knowledge management and sharing with other users. This means that both novice and experienced programmers can use the information gathered there to better understand tasks and find helpful tips or solutions.
+[Home](Home) | [Getting started](Getting-Started) | [Project map](Project-Map) | [Sources and reuse](Sources-and-Reuse)
 
-For those interested in creating their own wiki pages on GitHub, it's worth noting the available tools and features, such as GitHub Pages, which enable publishing websites directly from repositories. This is an excellent way to present projects and share documentation with the broader community.
+## Environment
+
+Windows with Visual Studio 2022, Desktop Development with C++, and the solution's NuGet dependencies.
+
+## Scope and status
+
+The README's root LICENSE.txt link is not enough to establish a repository-wide license when that file is absent from the inspected root tree. Review actual component notices before reuse. No application binary release is claimed by this wiki.
+
+This wiki documents the repository as published on the haribo841 account. It does not change authorship, licensing or source code.
+
+[Published source](https://github.com/haribo841/Cpp-challenges) | [Source snapshot 14fb34d](https://github.com/haribo841/Cpp-challenges/tree/14fb34d503c2e273a21234defe92874881d0342a) | [Report a documentation issue](https://github.com/haribo841/Cpp-challenges/issues)
+
+Documentation snapshot: 2026-10-31. Setup commands below are sourced from the inspected repository; this wiki update does not claim a new successful application build, model inference or production deployment.
+
+## Exercise catalog
+
+All 102 numbered implementations (000-101) have a page linking their current source, header and available GoogleTest block. Historical notes and work-in-progress markers are retained below the current source.
+
+- [000 True](%23000-TRUE)
+- [001 Sum of Two Numbers](%23001-Sum-of-Two-Numbers)
+- [002 Minutes into Seconds](%23002-Minutes-into-Seconds)
+- [003 Next Number from the Integer Passed](%23003-Next-Number-from-the-Integer-Passed)
+- [004 Circuit Power Calculator](%23004-Circuit-Power-Calculator)
+- [005 Convert Age to Days](%23005-Convert-Age-to-Days)
+- [006 Area of a Triangle](%23006-Area-of-a-Triangle)
+- [007 Remainder from Two Numbers](%23007-Remainder-from-Two-Numbers)
+- [008 Less than or Equal to Zero](%23008-Less-than-or-Equal-to-Zero)
+- [009 Less Than 100](%23009-Less-Than-100)
+- [010 Are the Numbers Equal](%23010-Are-the-Numbers-Equal)
+- [011 Return Something to Me](%23011-Return-Something-to-Me)
+- [012 Flip the Boolean](%23012-Flip-the-Boolean)
+- [013 Convert Hours into Seconds](%23013-Convert-Hours-into-Seconds)
+- [014 Sum of Polygon Angles](%23014-Sum-of-Polygon-Angles)
+- [015 Are the Numbers Equal](%23015-Are-the-Numbers-Equal)
+- [016 Basic Variable Assignment](%23016-Basic-Variable-Assignment)
+- [017 Using the And Operator](%23017-Using-the-AND-Operator)
+- [018 Basketball Points](%23018-Basketball-Points)
+- [019 Perimeter of a Rectangle](%23019-Perimeter-of-a-Rectangle)
+- [020 Name Greeting](%23020-Name-Greeting!)
+- [021 The Farm Problem](%23021-The-Farm-Problem)
+- [022 Football Points](%23022-Football-Points)
+- [023 First Element in an Array](%23023-First-Element-in-an-Array)
+- [024 Hours and Minutes into Seconds](%23024-Hours-and-Minutes-into-Seconds)
+- [025 Buggy Code](%23025-Buggy-Code)
+- [026 Maximum Edge of a Triangle](%23026-Maximum-Edge-of-a-Triangle)
+- [027 Inches to Feet](%23027-Inches-to-Feet)
+- [028 Integer is Divisible By Five](%23028-Integer-is-Divisible-By-Five)
+- [029 Correct the Mistakes](%23029-Correct-the-Mistakes)
+- [030 Flip the int Boolean](%23030-Flip-the-Integer-Boolean)
+- [031 Divides Evenly](%23031-Divides-Evenly)
+- [032 Frames Per Second](%23032-Frames-Per-Second)
+- [033 Profitable Gamble](%23033-Profitable-Gamble)
+- [034 Multiple of 100](%23034-Multiple-of-100)
+- [035 Time for Milk and Cookies](%23035-Time-for-Milk-and-Cookies)
+- [036 Number of Stickers](%23036-Number-of-Stickers)
+- [037 Stack the Boxes](%23037-Stack-the-Boxes)
+- [038 Buggy Code 2](%23038-Buggy-Code-2)
+- [039 Check Whether a Given Number Is Odd](%23039-Check-Whether-a-Given-Number-Is-Odd)
+- [040 Nth Even Number](%23040-Nth-Even-Number)
+- [041 Free Coffee Cups](%23041-Free-Coffee-Cups)
+- [042 Concatenate First and Last Name into One String](%23042-Concatenate-First-and-Last-Name-into-One-String)
+- [043 Area of a Rectangle](%23043-Area-of-a-Rectangle)
+- [044 Empty String](%23044-Empty-String)
+- [045 Compare Strings by Count of Characters](%23045-Compare-Strings-by-Count-of-Characters)
+- [046 String Odd or Even](%23046-String-Odd-or-Even)
+- [047 Return Negative](%23047-Return-Negative)
+- [048 Drinks Allowed](%23048-Drinks-Allowed)
+- [049 Recreating Function](%23049-Recreating-Function)
+- [050 Number Even or Odd](%23050-Number-Even-or-Odd)
+- [051 Broken Bridge](%23051-Broken-Bridge)
+- [052 Last Character](%23052-Last-Character)
+- [053 Length of a String](%23053-Length-of-a-String)
+- [054 Max Min Difference](%23054-Max-Min-Difference)
+- [055 String as an Integer](%23055-String-as-an-Integer)
+- [056 Check String for Spaces](%23056-Check-String-for-Spaces)
+- [057 Both Zero, Negative or Positive](%23057-Both-Zero%2C-Negative-or-Positive)
+- [058 Char to ASCII](%23058-Char-to-ASCII)
+- [059 Length of Number](%23059-Length-of-Number)
+- [060 Slice of Pie](%23060-Slice-of-Pie)
+- [061 Last Element in an Array](%23061-Last-Element-in-an-Array)
+- [062 Singular or Plural](%23062-Singular-or-Plural)
+- [063 Add, Subtract, Multiply or Divide](%23063-Add%2C-Subtract%2C-Multiply-or-Divide)
+- [064 String to Integer and Vice Versa](%23064-String-to-Integer-and-Vice-Versa)
+- [065 The Modulus Operator Function](%23065-The-Modulus-Operator-Function)
+- [066 Smallest Number in an Array](%23066-Smallest-Number-in-an-Array)
+- [067 Largest Number in an Array](%23067-Largest-Number-in-an-Array)
+- [068 First and Last Character of a String](%23068-First-and-Last-Character-of-a-String)
+- [069 String Operation](%23069-String-Operation)
+- [070 Case Insensitive Comparison](%23070-Case-Insensitive-Comparison)
+- [071 Difference of Max and Min Numbers in Array](%23071-Difference-of-Max-and-Min-Numbers-in-Array-%5BWIP%5D)
+- [072 String Ending Matches](%23072)
+- [073 Find the Index 1](%23073)
+- [074 Amazing Edabit](%23074)
+- [075 OnOff Switches](%23075)
+- [076 Word Endings](%23076)
+- [077 Find Digit Amount](%23077)
+- [078 Missing Third Angle](%23078)
+- [079 Array Containing a Given Number](%23079)
+- [080 Sum of Resistance in Series Circuits](%23080)
+- [081 Reverse an Array](%23081)
+- [082 First and Last Elements in an Array](%23082)
+- [083 No Conditionals](%23083)
+- [084 Triangular number](%23084)
+- [085 Sum of Cubes](%23085)
+- [086 Concatenating Two Integer Arrays](%23086)
+- [087 The Study of Wumbology](%23087)
+- [088 Smash Factor](%23088)
+- [089 True Count](%23089-True-Count)
+- [090 Arguments Count](%23090--Arguments-Count)
+- [091 Yen to USD](%23091-Yen-to-USD)
+- [092 Lowercase, Uppercase or Mixed](%23092-Lowercase-Uppercase-or-Mixed)
+- [093 Number to Dashes](%23093-Number-to-Dashes)
+- [094 Find the Index](%23094-Find-the-Index)
+- [095 Back to Home](%23095-Back-to-Home)
+- [096 Word Count](%23096-Word-Count)
+- [097 Days in a Month](%23097-Days-in-a-Month)
+- [098 Syllables Count](%23098-Syllables-Count)
+- [099 Hurdle Jump](%23099-Hurdle-Jump)
+- [100 Instances of a Character in a String](%23100-Instances-of-a-Character-in-a-String)
+- [101 Buggy Code4](%23101-Buggy-Code4)
+
+[Original Home archive](Archive-Home-2026-10-31)
